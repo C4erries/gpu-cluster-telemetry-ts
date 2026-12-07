@@ -8,3 +8,5 @@ data/raw/
 .DS_Store
 пример/
 временные ряды задания/
+src/
+build_packet_*.py
