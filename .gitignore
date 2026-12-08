@@ -10,3 +10,4 @@ data/raw/
 временные ряды задания/
 src/
 build_packet_*.py
+review_export/
